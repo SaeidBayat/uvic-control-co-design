@@ -1,142 +1,142 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="https://saeidbayat.github.io/sitemap_style.xsl" ?>
+<?xml-stylesheet type="text/xsl" href="https://www.saeidbayat.com/sitemap_style.xsl" ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://saeidbayat.github.io</loc>
+    <loc>https://www.saeidbayat.com</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/course-outline</loc>
+    <loc>https://www.saeidbayat.com/course-outline</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/uvic-curriculum</loc>
+    <loc>https://www.saeidbayat.com/uvic-curriculum</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/how-to-use</loc>
+    <loc>https://www.saeidbayat.com/how-to-use</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/notation</loc>
+    <loc>https://www.saeidbayat.com/notation</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/introduction</loc>
+    <loc>https://www.saeidbayat.com/introduction</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/introduction/active-mechanical-systems</loc>
+    <loc>https://www.saeidbayat.com/introduction/active-mechanical-systems</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/introduction/design-control-coupling</loc>
+    <loc>https://www.saeidbayat.com/introduction/design-control-coupling</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/introduction/sequential-and-integrated-design</loc>
+    <loc>https://www.saeidbayat.com/introduction/sequential-and-integrated-design</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/introduction/applications-and-activities</loc>
+    <loc>https://www.saeidbayat.com/introduction/applications-and-activities</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/modeling</loc>
+    <loc>https://www.saeidbayat.com/modeling</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/modeling/assumptions-and-units</loc>
+    <loc>https://www.saeidbayat.com/modeling/assumptions-and-units</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/modeling/mass-spring-damper</loc>
+    <loc>https://www.saeidbayat.com/modeling/mass-spring-damper</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/modeling/state-space-and-simulation</loc>
+    <loc>https://www.saeidbayat.com/modeling/state-space-and-simulation</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/modeling/modeling-notebook</loc>
+    <loc>https://www.saeidbayat.com/modeling/modeling-notebook</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/feedback</loc>
+    <loc>https://www.saeidbayat.com/feedback</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/feedback/feedback-review</loc>
+    <loc>https://www.saeidbayat.com/feedback/feedback-review</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/feedback/controller-parameters</loc>
+    <loc>https://www.saeidbayat.com/feedback/controller-parameters</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/feedback/hardware-limits</loc>
+    <loc>https://www.saeidbayat.com/feedback/hardware-limits</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/feedback/control-notebook</loc>
+    <loc>https://www.saeidbayat.com/feedback/control-notebook</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/optimization</loc>
+    <loc>https://www.saeidbayat.com/optimization</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/optimization/objectives-and-constraints</loc>
+    <loc>https://www.saeidbayat.com/optimization/objectives-and-constraints</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/optimization/sweeps-and-feasibility</loc>
+    <loc>https://www.saeidbayat.com/optimization/sweeps-and-feasibility</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/optimization/constrained-optimization</loc>
+    <loc>https://www.saeidbayat.com/optimization/constrained-optimization</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/optimization/optimization-notebook</loc>
+    <loc>https://www.saeidbayat.com/optimization/optimization-notebook</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/formulation</loc>
+    <loc>https://www.saeidbayat.com/formulation</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/formulation/design-variables</loc>
+    <loc>https://www.saeidbayat.com/formulation/design-variables</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/formulation/dynamics-and-performance</loc>
+    <loc>https://www.saeidbayat.com/formulation/dynamics-and-performance</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/formulation/shared-constraints</loc>
+    <loc>https://www.saeidbayat.com/formulation/shared-constraints</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/formulation/formulation-workshop</loc>
+    <loc>https://www.saeidbayat.com/formulation/formulation-workshop</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/design-comparisons</loc>
+    <loc>https://www.saeidbayat.com/design-comparisons</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/design-comparisons/baseline</loc>
+    <loc>https://www.saeidbayat.com/design-comparisons/baseline</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/design-comparisons/joint-search</loc>
+    <loc>https://www.saeidbayat.com/design-comparisons/joint-search</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/design-comparisons/iteration-and-nesting</loc>
+    <loc>https://www.saeidbayat.com/design-comparisons/iteration-and-nesting</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/design-comparisons/comparison-notebook</loc>
+    <loc>https://www.saeidbayat.com/design-comparisons/comparison-notebook</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/verification</loc>
+    <loc>https://www.saeidbayat.com/verification</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/verification/numerical-checks</loc>
+    <loc>https://www.saeidbayat.com/verification/numerical-checks</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/verification/sensitivity</loc>
+    <loc>https://www.saeidbayat.com/verification/sensitivity</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/verification/data-and-limitations</loc>
+    <loc>https://www.saeidbayat.com/verification/data-and-limitations</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/verification/engineering-recommendation</loc>
+    <loc>https://www.saeidbayat.com/verification/engineering-recommendation</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/wave-energy-project</loc>
+    <loc>https://www.saeidbayat.com/wave-energy-project</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/wave-energy-project/project-brief</loc>
+    <loc>https://www.saeidbayat.com/wave-energy-project/project-brief</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/wave-energy-project/predict-and-plan</loc>
+    <loc>https://www.saeidbayat.com/wave-energy-project/predict-and-plan</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/wave-energy-project/compare-combinations</loc>
+    <loc>https://www.saeidbayat.com/wave-energy-project/compare-combinations</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/wave-energy-project/select-check-explain</loc>
+    <loc>https://www.saeidbayat.com/wave-energy-project/select-check-explain</loc>
   </url>
   <url>
-    <loc>https://saeidbayat.github.io/references</loc>
+    <loc>https://www.saeidbayat.com/references</loc>
   </url>
 </urlset>

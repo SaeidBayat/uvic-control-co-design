@@ -53,6 +53,6 @@ The buoy coefficients are synthetic and do not represent measured or validated U
 
 ## Publication
 
-The course website is hosted at https://saeidbayat.github.io/uvic-control-co-design/ with source and deployment files at https://github.com/SaeidBayat/uvic-control-co-design.
+The course website is hosted at https://www.saeidbayat.com/uvic-control-co-design/ with source and deployment files at https://github.com/SaeidBayat/uvic-control-co-design.
 
 The local publication checkout is `../UVic_CCD_Publication/`. Build the static site with `BASE_URL=/uvic-control-co-design npm run build:site`, then run that checkout's `prepare_site.py --export ../Undergraduate_CCD_Book/_build/html` to refresh its `docs/` folder. Push the updated sources and `docs/` to its `main` branch to update the public book. For the local preview, continue using `npm run dev` without `BASE_URL`.

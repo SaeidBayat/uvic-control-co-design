@@ -13,7 +13,7 @@ GitHub Pages should serve the `main` branch's `/docs` folder. The `.nojekyll` fi
 
 ## Website
 
-https://saeidbayat.github.io/uvic-control-co-design/
+https://www.saeidbayat.com/uvic-control-co-design/
 
 ## Rebuild
 

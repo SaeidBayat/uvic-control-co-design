@@ -11,7 +11,7 @@ parser.add_argument("--export", type=Path,
                     default=ROOT / "course-source" / "_build" / "html")
 SOURCE = parser.parse_args().export.resolve()
 DESTINATION = ROOT / "docs"
-ORIGIN = "https://saeidbayat.github.io"
+ORIGIN = "https://www.saeidbayat.com"
 BASE_PATH = "/uvic-control-co-design"
 
 if not (SOURCE / "index.html").is_file():
