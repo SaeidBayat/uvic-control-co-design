@@ -1,0 +1,14 @@
+{
+  "name": "undergraduate-control-co-design-book",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "myst start --port 3100 --server-port 3101",
+    "build": "myst build --html --strict",
+    "build:site": "myst build --html --strict",
+    "check": "myst build --site --strict"
+  },
+  "devDependencies": {
+    "mystmd": "1.7.1"
+  }
+}

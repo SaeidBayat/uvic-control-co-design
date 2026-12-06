@@ -1,0 +1,11 @@
+.DS_Store
+.openai/
+preview-root/
+/*.zip
+course-source/node_modules
+course-source/_build/
+course-source/__pycache__/
+course-source/**/__pycache__/
+course-source/.ipynb_checkpoints/
+course-source/**/.ipynb_checkpoints/
+course-source/assets/*-prompt.txt

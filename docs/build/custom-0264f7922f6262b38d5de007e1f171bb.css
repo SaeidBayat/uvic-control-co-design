@@ -1,0 +1,106 @@
+/* University of Victoria web palette. Official artwork remains unmodified.
+   Source: https://www.uvic.ca/brand/brand-guidelines/colours-fonts/index.php */
+:root {
+  --uvic-navy: #002754;
+  --uvic-blue: #005493;
+  --uvic-green: #26a739;
+  --uvic-yellow: #f5aa1c;
+  --uvic-light-blue: #bee7f9;
+  --content-max-width: 1120px;
+  --bd-sidebar-width: 260px;
+  --myst-color-link: #005493;
+  --myst-color-link-hover: #002754;
+  --myst-color-link-underline: #005493;
+  --myst-color-active: #005493;
+  --myst-color-active-bg: #e6f1f8;
+  --myst-color-active-surface: #edf5fa;
+  --myst-color-primary: #005493;
+  --myst-color-primary-hover: #002754;
+  --myst-color-focus-ring: #005493;
+  --myst-color-accent-text: #002754;
+  --myst-color-accent-surface: #edf5fa;
+  --myst-color-accent-surface-border: #9acbe6;
+  --myst-color-accent-surface-text: #002754;
+}
+body, h1, h2, h3, h4, h5, h6 {
+  font-family: "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+}
+/* A white masthead preserves the wordmark's contrast in either theme. */
+.myst-top-nav {
+  background: #fff !important;
+  border-top: 5px solid var(--uvic-navy);
+  border-bottom: 1px solid #d5e0e8;
+  box-shadow: 0 2px 10px rgb(0 39 84 / 5%);
+}
+.myst-top-nav .myst-home-link,
+.myst-top-nav button { color: var(--uvic-navy) !important; }
+.myst-home-link-logo {
+  background: #fff;
+  padding: 3px 18px 3px 0;
+  margin-right: 18px;
+  border-right: 1px solid #cbd8e2;
+}
+.myst-home-link-logo img { height: 38px; width: auto; }
+.myst-home-link > span {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+html:not(.dark) .article :is(h1, h2, h3) { color: var(--uvic-navy); }
+.article h1 { letter-spacing: -0.035em; line-height: 1.12; }
+.article :is(p, li, h1, h2, h3, h4) { text-align: left; }
+.article table { width: 100%; border-bottom: 3px solid var(--uvic-yellow); }
+html:not(.dark) .article thead { background: #edf5fa; }
+.article th { padding: 12px; }
+.article td { padding: 12px; vertical-align: top; }
+.myst-primary-sidebar-item-link[aria-current="page"] {
+  border-left: 3px solid var(--uvic-blue);
+  background: var(--myst-color-active-surface);
+  font-weight: 600;
+}
+/* Preserve legibility and accessible blue links when readers use dark mode. */
+html.dark {
+  --myst-color-link: #8acdf2;
+  --myst-color-link-hover: #bee7f9;
+  --myst-color-link-underline: #8acdf2;
+  --myst-color-active: #8acdf2;
+  --myst-color-active-bg: #143958;
+  --myst-color-active-surface: #143958;
+  --myst-color-primary: #8acdf2;
+  --myst-color-primary-hover: #bee7f9;
+  --myst-color-accent-text: #bee7f9;
+  --myst-color-accent-surface: #112f49;
+  --myst-color-accent-surface-border: #366580;
+  --myst-color-accent-surface-text: #e1f3fc;
+}
+@media (max-width: 640px) {
+  .myst-home-link { margin-left: 4px; }
+  .myst-home-link-logo { padding-right: 10px; margin-right: 10px; }
+  .myst-home-link-logo img { height: 30px; }
+  .myst-home-link > span { font-size: 0.78rem; max-width: 155px; }
+  .article th, .article td { padding: 9px; }
+}
+@media (max-width: 380px) {
+  .myst-home-link > span { max-width: 115px; font-size: 0.72rem; }
+  .myst-home-link-logo img { height: 26px; }
+}
+
+/* Course cover remains responsive and retains its full composition. */
+figure.course-cover { margin: 1.4rem 0 1.8rem; }
+figure.course-cover img { display: block; width: 100%; height: auto; border-radius: 6px; }
+figure.course-cover figcaption { font-size: 0.85rem; line-height: 1.5; }
+
+/* Results tables retain their natural column widths inside a keyboard-scrollable region. */
+.article .course-results { table-layout: auto; width: max-content; min-width: 100%; }
+.article .course-table-scroll { overflow-x: auto; max-width: 100%; margin: 1rem 0; }
+.article .course-table-scroll:focus-visible { outline: 2px solid var(--uvic-blue); outline-offset: 3px; }
+.article pre { max-width: 100%; overflow-x: auto; }
+.article figure { max-width: 100%; }
+.article figure img { object-fit: contain; height: auto; }
+@media (max-width: 480px) {
+  .myst-home-link > span { display: none; }
+  .myst-top-nav-bar > div:first-child { min-width: 0; margin-right: 0; }
+}
+
+/* Long display equations scroll within the article, not the entire page. */
+.article .katex-display { max-width: 100%; overflow-x: auto; overflow-y: hidden; padding-block: 0.35rem; }

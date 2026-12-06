@@ -1,0 +1,4 @@
+name,effective_mass_kg,radiation_damping_ns_m,hydrostatic_stiffness_n_m,excitation_n_per_m
+A,1200,180,1000,1000
+B,1800,260,1800,1500
+C,2400,360,2800,1900

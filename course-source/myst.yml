@@ -1,0 +1,82 @@
+version: 1
+project:
+  id: 6b198616-164e-4b2f-ad8b-e1774b559874
+  title: Control Co-Design of Mechanical Systems
+  description: A fourth-year Mechanical Engineering BEng elective for the University of Victoria, connecting physical design, feedback control, and marine energy.
+  authors:
+    - name: Saeid Bayat
+  toc:
+    - file: index.md
+    - file: course-outline.md
+    - file: uvic-curriculum.md
+    - file: how-to-use.md
+    - file: notation.md
+    - title: "Chapter 1: Why Design the System and Controller Together?"
+      children:
+        - file: 01_introduction/00-index.md
+        - file: 01_introduction/01-active-mechanical-systems.ipynb
+        - file: 01_introduction/02-design-control-coupling.ipynb
+        - file: 01_introduction/03-sequential-and-integrated-design.ipynb
+        - file: 01_introduction/04-applications-and-activities.ipynb
+    - title: "Chapter 2: Modeling and Simulating Mechanical Systems"
+      children:
+        - file: 02_modeling/00-index.md
+        - file: 02_modeling/01-assumptions-and-units.ipynb
+        - file: 02_modeling/02-mass-spring-damper.ipynb
+        - file: 02_modeling/03-state-space-and-simulation.ipynb
+        - file: 02_modeling/04-modeling-notebook.ipynb
+    - title: "Chapter 3: Feedback Control as an Engineering Design Choice"
+      children:
+        - file: 03_feedback/00-index.md
+        - file: 03_feedback/01-feedback-review.ipynb
+        - file: 03_feedback/02-controller-parameters.ipynb
+        - file: 03_feedback/03-hardware-limits.ipynb
+        - file: 03_feedback/04-control-notebook.ipynb
+    - title: "Chapter 4: Engineering Optimization for Co-Design"
+      children:
+        - file: 04_optimization/00-index.md
+        - file: 04_optimization/01-objectives-and-constraints.ipynb
+        - file: 04_optimization/02-sweeps-and-feasibility.ipynb
+        - file: 04_optimization/03-constrained-optimization.ipynb
+        - file: 04_optimization/04-optimization-notebook.ipynb
+    - title: "Chapter 5: Formulating a Control Co-Design Problem"
+      children:
+        - file: 05_formulation/00-index.md
+        - file: 05_formulation/01-design-variables.ipynb
+        - file: 05_formulation/02-dynamics-and-performance.ipynb
+        - file: 05_formulation/03-shared-constraints.ipynb
+        - file: 05_formulation/04-formulation-workshop.ipynb
+    - title: "Chapter 6: Comparing Sequential and Integrated Design"
+      children:
+        - file: 06_design_comparisons/00-index.md
+        - file: 06_design_comparisons/01-baseline.ipynb
+        - file: 06_design_comparisons/02-joint-search.ipynb
+        - file: 06_design_comparisons/03-iteration-and-nesting.ipynb
+        - file: 06_design_comparisons/04-comparison-notebook.ipynb
+    - title: "Chapter 7: Checking Results and Making Engineering Decisions"
+      children:
+        - file: 07_verification/00-index.md
+        - file: 07_verification/01-numerical-checks.ipynb
+        - file: 07_verification/02-sensitivity.ipynb
+        - file: 07_verification/03-data-and-limitations.ipynb
+        - file: 07_verification/04-engineering-recommendation.ipynb
+    - title: "Chapter 8: Guided Project: Co-Design a Wave-Energy Buoy"
+      children:
+        - file: 08_wave_energy_project/00-index.md
+        - file: 08_wave_energy_project/01-project-brief.ipynb
+        - file: 08_wave_energy_project/02-predict-and-plan.ipynb
+        - file: 08_wave_energy_project/03-compare-combinations.ipynb
+        - file: 08_wave_energy_project/04-select-check-explain.ipynb
+    - file: references.md
+site:
+  template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
+  options:
+    style: ./custom.css
+    logo: ./assets/uvic-wordmark-colour.svg
+    logo_dark: ./assets/uvic-wordmark-colour.svg
+    logo_alt: University of Victoria
+    favicon: ./assets/uvic-favicon.png
+    logo_text: "Mechanical Engineering · BEng"
+    hide_toc: false
+    hide_footer_links: false
+    folders: true
