@@ -5,13 +5,13 @@ Faculty of Engineering and Computer Science
 
 *Fourth-year BEng technical elective · Prepared by Saeid Bayat*
 
-:::{figure} assets/uvic-co-design-cover-v1.png
-:alt: Conceptual wave-energy buoy near a forested coastline, with alternative buoy shapes and arrows linking physical design to a feedback controller on a laptop.
+:::{figure} assets/illustrations/wave-energy-coast-v2.png
+:alt: Conceptual yellow wave-energy buoy near a forested British Columbia coastline, with an underwater cutaway showing a PTO connected to an ideal fixed reference.
 :width: 100%
 :align: center
 :class: course-cover
 
-Physical design and control, developed together. A conceptual view of the guided wave-energy buoy project.
+From coastal waves to engineering decisions. A conceptual view of the guided wave-energy buoy project.
 :::
 
 This course connects physical design, feedback control, and engineering optimization for UVic's Mechanical Engineering BEng students. Its eight chapters contain worked examples, guided Python explorations, prediction activities, and quantitative practice problems.
