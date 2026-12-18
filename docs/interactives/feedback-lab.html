@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interactive spring and feedback lab</title>
+<style>
+:root{color-scheme:light;--navy:#002754;--blue:#005493;--green:#008538;--gold:#b47800;--pale:#edf5fa;--muted:#52687a;--border:#cedeea;--red:#ad342c}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--navy);font:14px/1.45 Arial,Helvetica,sans-serif}.lab{max-width:900px;margin:auto;padding:20px 18px 16px;border:1px solid var(--border);border-radius:12px;background:linear-gradient(#f5f9fc,#fff 180px)}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.eyebrow{font-size:11px;letter-spacing:.09em;font-weight:700;text-transform:uppercase;color:var(--blue)}.live{font-size:11px;color:var(--green);font-weight:700;white-space:nowrap}.live:before{content:' ';display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:6px}h1{font-size:24px;line-height:1.2;letter-spacing:-.025em;margin:7px 0 6px}.intro{margin:0 0 16px;color:var(--muted)}.controls{display:grid;grid-template-columns:1fr 1fr;gap:16px}.control{background:#fff;border:1px solid var(--border);border-radius:8px;padding:12px}.control label{display:block;font-weight:700;margin-bottom:7px;font-size:13px}.control output{float:right;color:var(--blue);font-variant-numeric:tabular-nums;font-size:13px}.control input{display:block;width:100%;margin:12px 0 2px;accent-color:var(--blue);cursor:pointer}.limits{display:flex;justify-content:space-between;font-size:11px;color:var(--muted)}button{font:inherit;cursor:pointer;border:1px solid #a8c7dc;background:#fff;border-radius:6px;padding:5px 10px;color:var(--blue);font-weight:700;font-size:12px}button:hover{background:var(--pale)}button:focus-visible,input:focus-visible{outline:3px solid #58a5d9;outline-offset:4px}.bar{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:13px 0 6px}.regime{font-size:12px;color:var(--muted)}.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;margin:5px 0 0}.legend span:before{content:'';display:inline-block;width:25px;margin-right:6px;vertical-align:middle;border-top:3px solid var(--blue)}.legend .baseline:before{border-top:2px dashed #8396a5}svg{display:block;width:100%;height:auto;overflow:visible}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.metric{border-radius:7px;padding:9px;background:var(--pale);min-width:0}.metric small{display:block;font-size:11px;color:var(--muted)}.metric output{font-weight:700;font-size:19px;font-variant-numeric:tabular-nums}.status{margin:10px 0 7px;padding:8px 10px;border-left:4px solid var(--green);background:#edf7f1;font-size:13px}.status.bad{border-left-color:var(--red);background:#fff0ed;color:#8f251f}.fixed,.note{font-size:11.5px;line-height:1.5;color:var(--muted);margin:5px 0}.fixed{font-variant-numeric:tabular-nums}.note{margin-bottom:0}noscript{display:block;padding:18px;color:var(--red)}@media(max-width:480px){.lab{padding:15px 12px}.controls{grid-template-columns:1fr;gap:10px}.metrics{grid-template-columns:1fr 1fr}h1{font-size:22px}.top{align-items:flex-start}.bar{align-items:flex-start}.metric output{font-size:20px}}
+.plot-scroll{max-width:100%;overflow-x:auto;overflow-y:hidden}.plot-scroll:focus-visible{outline:3px solid #58a5d9;outline-offset:3px}@media(max-width:480px){.plot-scroll svg{min-width:620px}}
+</style>
+</head>
+<body>
+<main class="lab" aria-label="Interactive spring and feedback experiment">
+<div class="top"><span class="eyebrow">3.4 · Live exploration</span><span class="live">Updates as you move</span></div>
+<h1>Tune hardware and feedback</h1>
+<p class="intro">Move either slider. Compare the response and force with the dashed baseline.</p>
+<div class="controls">
+<div class="control"><label for="spring">Spring stiffness, <i>k</i> <output id="spring-value" for="spring">8.0 N/m</output></label><input type="range" id="spring" min="4" max="24" step="0.5" value="8" aria-label="Spring stiffness k"><div class="limits"><span>4 N/m</span><span>24 N/m</span></div></div>
+<div class="control"><label for="gain">Derivative gain, <i>K</i><sub>d</sub> <output id="gain-value" for="gain">4.00 N s/m</output></label><input type="range" id="gain" min="0" max="12" step="0.25" value="4" aria-label="Derivative gain Kd"><div class="limits"><span>0 N s/m</span><span>12 N s/m</span></div></div>
+</div>
+<div class="bar"><span id="regime" class="regime"></span><button type="button" id="reset">Restore baseline</button></div>
+<div class="legend" aria-label="Plot legend"><span>Current settings</span><span class="baseline">Baseline: k = 8, Kd = 4</span></div>
+<div class="plot-scroll" role="region" tabindex="0" aria-label="Response plots; scroll horizontally on a narrow screen">
+<svg id="response-plot" viewBox="0 0 680 390" role="img" aria-labelledby="plot-title plot-description">
+<title id="plot-title">Displacement and ideal actuator force over twelve seconds</title><desc id="plot-description">Blue curves update with the sliders. Dashed gray curves are the fixed baseline. Gold dashed lines mark the positive and negative 2.5 newton force rating. The axes stay fixed.</desc>
+<g id="axes"></g><g fill="none" stroke-linejoin="round" stroke-linecap="round"><path id="baseline-x" stroke="#8396a5" stroke-width="2" stroke-dasharray="6 4"/><path id="baseline-u" stroke="#8396a5" stroke-width="2" stroke-dasharray="6 4"/><path id="current-x" stroke="#005493" stroke-width="2.7"/><path id="current-u" stroke="#005493" stroke-width="2.7"/></g>
+</svg>
+</div>
+<div class="metrics" aria-label="Calculated performance">
+<div class="metric"><small>Motion score Jx</small><output id="motion-score">—</output></div>
+<div class="metric"><small>Effort score Ju</small><output id="effort-score">—</output></div>
+<div class="metric"><small>Total J = Jx + 0.05 Ju</small><output id="total-score">—</output></div>
+<div class="metric"><small>Sampled peak |u| [N]</small><output id="peak-force">—</output></div>
+</div>
+<p id="rating-status" class="status" role="status" aria-live="polite"></p>
+<p class="fixed">Fixed: m = 2 kg, c = 1 N s/m, Kp = 4 N/m; x(0) = 0.30 m, v(0) = 0.</p>
+<p class="note">Ideal unsaturated PD control; no external force. Scores use a 0.005 s grid over 12 s. The sampled peak is an estimate, not a continuous-time force guarantee. Hardware cost is not included.</p>
+<noscript>Enable JavaScript to use the sliders. The Python exploration in the course reproduces the same model.</noscript>
+</main>
+<script id="feedback-model">
+'use strict';
+// Exact free response of m*x'' + (c+Kd)*x' + (k+Kp)*x = 0.
+// Numerical scores use the same grid and trapezoidal rule as the course notebook.
+function sinc(z) { const z2=z*z; return Math.abs(z)<1e-4 ? 1-z2/6+z2*z2/120 : Math.sin(z)/z; }
+function sinhc(z) { const z2=z*z; return Math.abs(z)<1e-4 ? 1+z2/6+z2*z2/120 : Math.sinh(z)/z; }
+function feedbackResponse(k,kd,n=2401) {
+  if(!Number.isFinite(k)||!Number.isFinite(kd)||k<4||k>24||kd<0||kd>12||!Number.isInteger(n)||n<2) throw new RangeError('Use the specified slider bounds and at least two time points.');
+  const m=2,c=1,kp=4,x0=.30,T=12,dt=T/(n-1),alpha=(c+kd)/(2*m),wn2=(k+kp)/m,delta=alpha*alpha-wn2;
+  const regime=Math.abs(delta)<1e-12?'Critically damped':delta<0?'Underdamped':'Overdamped';
+  const t=[],x=[],v=[],u=[];let motion=0,effort=0,peak=0;
+  for(let i=0;i<n;i++) {
+    const time=i*dt;let C,S;
+    if(Math.abs(delta)<1e-12){C=1;S=time;}
+    else if(delta<0){const z=Math.sqrt(-delta)*time;C=Math.cos(z);S=time*sinc(z);}
+    else{const z=Math.sqrt(delta)*time;C=Math.cosh(z);S=time*sinhc(z);}
+    const decay=Math.exp(-alpha*time),xi=x0*decay*(C+alpha*S),vi=-wn2*x0*decay*S,ui=-kp*xi-kd*vi;
+    t.push(time);x.push(xi);v.push(vi);u.push(ui);
+    const weight=(i===0||i===n-1)?.5:1;
+    motion+=weight*(xi/.30)**2;effort+=weight*(ui/2)**2;peak=Math.max(peak,Math.abs(ui));
+  }
+  const jx=motion*dt/T,ju=effort*dt/T;
+  return {k,kd,t,x,v,u,jx,ju,score:jx+.05*ju,peak,feasible:peak<=2.5,regime,omega:Math.sqrt(wn2),zeta:alpha/Math.sqrt(wn2)};
+}
+</script>
+<script id="feedback-interface">
+'use strict';
+const el=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg',left=72,width=584,topX=30,topU=224,height=120;
+function svg(tag,attrs,text){const node=document.createElementNS(NS,tag);Object.entries(attrs).forEach(([k,v])=>node.setAttribute(k,v));if(text!==undefined)node.textContent=text;el('axes').appendChild(node);return node;}
+function yPosition(value,top,limit){return top+height*(1-(value+limit)/(2*limit));}
+for(const [top,limit,title] of [[topX,.33,'Displacement x [m]'],[topU,5,'Ideal actuator force u [N]']]) {
+  svg('text',{x:left,y:top-13,fill:'#002754','font-size':14,'font-weight':700},title);
+  for(const time of [0,3,6,9,12]) {const x=left+width*time/12;svg('line',{x1:x,x2:x,y1:top,y2:top+height,stroke:'#e0e9ef','stroke-width':1});svg('text',{x,y:top+height+20,fill:'#52687a','font-size':12,'text-anchor':'middle'},time);}
+  for(const value of (top===topX?[-.3,0,.3]:[-5,0,5])) {const y=yPosition(value,top,limit);svg('line',{x1:left,x2:left+width,y1:y,y2:y,stroke:value===0?'#becfdc':'#e0e9ef','stroke-width':1});svg('text',{x:left-11,y:y+4,fill:'#52687a','font-size':12,'text-anchor':'end'},value);}
+  svg('line',{x1:left,x2:left+width,y1:top+height,y2:top+height,stroke:'#9db6c8','stroke-width':1});
+}
+for(const value of [-2.5,2.5]) {const y=yPosition(value,topU,5);svg('line',{x1:left,x2:left+width,y1:y,y2:y,stroke:'#b47800','stroke-width':1.4,'stroke-dasharray':'5 4'});}
+svg('text',{x:left+width-5,y:yPosition(2.5,topU,5)-6,fill:'#976200','font-size':11.5,'text-anchor':'end'},'±2.5 N rating');
+svg('text',{x:left+width/2,y:topU+height+42,fill:'#52687a','font-size':13,'text-anchor':'middle'},'Time t [s]');
+function linePath(result,kind){const top=kind==='x'?topX:topU,limit=kind==='x'?.33:5;let path='';for(let i=0;i<result.t.length;i+=4){path+=(i?'L':'M')+(left+width*result.t[i]/12).toFixed(2)+','+yPosition(result[kind][i],top,limit).toFixed(2);}return path;}
+const baseline=feedbackResponse(8,4);el('baseline-x').setAttribute('d',linePath(baseline,'x'));el('baseline-u').setAttribute('d',linePath(baseline,'u'));
+function update(){const k=Number(el('spring').value),kd=Number(el('gain').value),r=feedbackResponse(k,kd);el('spring-value').textContent=k.toFixed(1)+' N/m';el('gain-value').textContent=kd.toFixed(2)+' N s/m';el('spring').setAttribute('aria-valuetext',k.toFixed(1)+' newtons per metre');el('gain').setAttribute('aria-valuetext',kd.toFixed(2)+' newton seconds per metre');el('current-x').setAttribute('d',linePath(r,'x'));el('current-u').setAttribute('d',linePath(r,'u'));el('motion-score').textContent=r.jx.toFixed(5);el('effort-score').textContent=r.ju.toFixed(5);el('total-score').textContent=r.score.toFixed(5);el('peak-force').textContent=r.peak.toFixed(3);el('regime').textContent=r.regime+' · damping ratio '+r.zeta.toFixed(2);el('rating-status').textContent=r.feasible?'Within the 2.5 N rating on the sampled grid.':'Exceeds the 2.5 N rating: reject this ideal-control candidate.';el('rating-status').className='status'+(r.feasible?'':' bad');el('plot-description').textContent='Current spring stiffness '+k+' newtons per metre and derivative gain '+kd+' newton seconds per metre. '+r.regime+'. The blue displacement and force curves are compared with the fixed dashed baseline. Sampled peak force '+r.peak.toFixed(3)+' newtons. '+(r.feasible?'Within':'Exceeds')+' the 2.5 newton rating.';}
+el('spring').addEventListener('input',update);el('gain').addEventListener('input',update);el('reset').addEventListener('click',()=>{el('spring').value=8;el('gain').value=4;update();});update();
+</script>
+</body>
+</html>

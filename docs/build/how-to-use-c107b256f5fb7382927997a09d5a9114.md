@@ -13,6 +13,7 @@ The numbers are deliberately small enough to audit. The two main examples are a 
 - 32 developed section notebooks across eight chapters.
 - Worked derivations and examples, prediction questions, guided activities, and practice problems.
 - Executable Python examples with saved plots and tables, so reading the website does not require running Python.
+- A live slider lab in Section 3.4 for comparing spring stiffness, feedback, motion, and force.
 - A shared, readable `coursekit.py`, synthetic project coefficients, explanatory diagrams, and numerical checks.
 
 ## Run the notebooks on your computer
@@ -33,6 +34,8 @@ On Windows, activate the environment with `.venv\Scripts\activate` instead. Use 
 The setup cell is collapsed on the website to keep the reading clear. Expand it to inspect imports, then examine the visible calculation cell and `coursekit.py` if you want to see every implementation step. A plot saved in a notebook does not update when you change the code until you run the cell again.
 
 ## Work with the figures
+
+In the [interactive feedback lab](03_feedback/04-control-notebook.ipynb#interactive-lab-move-the-sliders), move a slider to update the plots immediately. The notebook bundle also includes `assets/interactives/feedback-lab.html`; open that file in a browser to use the same lab offline.
 
 Before reading a plot, identify the horizontal and vertical quantities, their units, and the fixed test conditions. Distinguish amplitude from RMS and peak-to-peak motion. A dot on a tested grid is an evaluated design; a connecting line is not proof that all intermediate designs were tested.
 

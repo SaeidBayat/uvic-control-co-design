@@ -25,6 +25,12 @@ if DESTINATION.exists():
     shutil.rmtree(DESTINATION)
 shutil.copytree(SOURCE, DESTINATION)
 
+# The pinned MyST exporter leaves iframe URLs unchanged. Publish the standalone
+# lab at that stable URL, including all files needed for offline interaction.
+interactive_source = ROOT / "course-source" / "assets" / "interactives"
+if interactive_source.is_dir():
+    shutil.copytree(interactive_source, DESTINATION / "interactives")
+
 # The supported theme captures its temporary local export server as metadata.
 # Keep the documented BASE_URL prefix and replace only that metadata origin.
 for file in DESTINATION.rglob("*"):
@@ -36,7 +42,8 @@ for file in DESTINATION.rglob("*"):
 
 (DESTINATION / ".nojekyll").touch()
 files = sorted(path for path in DESTINATION.rglob("*") if path.is_file())
-assert len(list(DESTINATION.rglob("*.html"))) == 46
+assert len([p for p in DESTINATION.rglob("*.html")
+            if p.relative_to(DESTINATION).parts[0] != "interactives"]) == 46
 assert len(list(DESTINATION.rglob("*.ipynb"))) == 32
 assert len(list(DESTINATION.rglob("*.zip"))) == 1
 
