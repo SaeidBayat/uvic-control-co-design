@@ -20,7 +20,8 @@ def plot_style():
     plt.rcParams.update(
         {
             "figure.figsize": (7.4, 4.2),
-            "figure.dpi": 115,
+            "figure.dpi": 220,
+            "savefig.dpi": 300,
             "font.size": 12,
             "axes.spines.top": False,
             "axes.spines.right": False,

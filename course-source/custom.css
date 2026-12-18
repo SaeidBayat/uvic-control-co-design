@@ -68,6 +68,7 @@ html.dark {
   --myst-color-active-surface: #143958;
   --myst-color-primary: #8acdf2;
   --myst-color-primary-hover: #bee7f9;
+  --myst-color-focus-ring: #8acdf2;
   --myst-color-accent-text: #bee7f9;
   --myst-color-accent-surface: #112f49;
   --myst-color-accent-surface-border: #366580;
@@ -93,7 +94,7 @@ figure.course-cover figcaption { font-size: 0.85rem; line-height: 1.5; }
 /* Results tables retain their natural column widths inside a keyboard-scrollable region. */
 .article .course-results { table-layout: auto; width: max-content; min-width: 100%; }
 .article .course-table-scroll { overflow-x: auto; max-width: 100%; margin: 1rem 0; }
-.article .course-table-scroll:focus-visible { outline: 2px solid var(--uvic-blue); outline-offset: 3px; }
+.article .course-table-scroll:focus-visible { outline: 2px solid var(--myst-color-focus-ring); outline-offset: 3px; }
 .article pre { max-width: 100%; overflow-x: auto; }
 .article figure { max-width: 100%; }
 .article figure img { object-fit: contain; height: auto; }
