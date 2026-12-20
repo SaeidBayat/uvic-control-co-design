@@ -9,6 +9,7 @@ paths+=sorted(ROOT.glob('[0-9][0-9]_*/00-index.md'))
 paths+=sorted((ROOT/'data').glob('*'))
 paths+=sorted((ROOT/'assets'/'diagrams').glob('*'))
 paths+=sorted(p for p in (ROOT/'assets'/'interactives').rglob('*') if p.is_file())
+paths+=sorted(p for p in (ROOT/'assets'/'animations').rglob('*') if p.is_file())
 paths += sorted((ROOT/'scripts').glob('verify_*.py'))
 paths += [ROOT/'scripts'/'execute_notebooks.py']
 paths += [ROOT/'_build'/'model-verification.json',ROOT/'_build'/'notebook-execution.json',ROOT/'_build'/'review-model-verification.json',ROOT/'_build'/'interactive-verification.json']

@@ -1,0 +1,46 @@
+{
+  "collection": "Wave Energy Converter technologies",
+  "creator": "Marine Offshore Renewable Energy (MOREnergy Lab), Politecnico di Torino",
+  "source_page": "https://morenergylab.polito.it/wec/",
+  "license": "Creative Commons Attribution-ShareAlike 4.0 International",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "retrieved": "2026-12-20",
+  "assets": [
+    {
+      "file": "heaving-point-absorber.gif",
+      "source_title": "Notional Heaving Point Absorber",
+      "source_url": "https://morenergylab.polito.it/wp-content/uploads/2021/12/Point-Absorber-Ball.gif",
+      "width": 600,
+      "height": 600,
+      "frames": 81,
+      "loop_duration_ms": 3370,
+      "bytes": 8436869,
+      "sha256": "209d044c1b14bd54826b907398176d9d0fe4bf9a034d19c044952df03751f244",
+      "changes": "None. Original GIF bytes retained."
+    },
+    {
+      "file": "two-body-point-absorber.gif",
+      "source_title": "Two-Body Point Absorber",
+      "source_url": "https://morenergylab.polito.it/wp-content/uploads/2021/07/Point-Absorber.gif",
+      "width": 600,
+      "height": 600,
+      "frames": 38,
+      "loop_duration_ms": 3800,
+      "bytes": 3233667,
+      "sha256": "d3c0e4ac49e167967c286294a1bed579693cff7fa87c28a5dc535a842c036fd5",
+      "changes": "None. Original GIF bytes retained."
+    },
+    {
+      "file": "surface-attenuator.gif",
+      "source_title": "Surface Attenuator",
+      "source_url": "https://morenergylab.polito.it/wp-content/uploads/2021/07/Attenuator.gif",
+      "width": 600,
+      "height": 600,
+      "frames": 42,
+      "loop_duration_ms": 4200,
+      "bytes": 5810322,
+      "sha256": "9c7b8bb82c270a33a5608cd52b9c6b737e2c08bd23421bcafc8ac519c97c19d6",
+      "changes": "None. Original GIF bytes retained."
+    }
+  ]
+}

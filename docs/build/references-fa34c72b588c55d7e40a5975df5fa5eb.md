@@ -16,6 +16,10 @@ The undergraduate core uses parameterized feedback, small grids, and elementary 
 
 The harmonic-response and damping-optimum expressions in Chapter 8 are derived directly from the stated one-degree-of-freedom equation. The code checks that model rather than reproducing a full WEC-Sim implementation.
 
+## Wave-energy animations
+
+The Chapter 8 overview includes WEC animations by [MOREnergy Lab, Politecnico di Torino](https://morenergylab.polito.it/wec/), shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The original animations retain their source credit and license. They illustrate device motions and do not validate the course’s synthetic buoy coefficients.
+
 ## Numerical implementation
 
 - SciPy [`solve_ivp`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html): adaptive ODE integration, tolerances, and requested output times.

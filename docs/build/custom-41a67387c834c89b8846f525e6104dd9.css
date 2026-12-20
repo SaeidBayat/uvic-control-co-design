@@ -112,3 +112,10 @@ figure.course-cover figcaption { font-size: 0.85rem; line-height: 1.5; }
 @media (max-width: 480px) {
   .article .control-lab-frame > div { height: 1100px; }
 }
+
+/* Original WEC animations retain a clear square frame and readable captions.
+   The native expandable panel also lets readers hide the moving images. */
+.article .wec-gallery { gap: 1rem; margin: 1rem 0; }
+.article .wec-gallery figure { margin: 0; }
+.article .wec-gallery figure img { display: block; width: 100%; max-width: 300px; margin-inline: auto; border-radius: 5px; }
+.article .wec-gallery figcaption { font-size: 0.85rem; line-height: 1.5; }
